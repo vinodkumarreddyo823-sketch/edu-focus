@@ -1,0 +1,5 @@
+{
+  "name": "EduFocus: Smart Classroom Attention Management",
+  "description": "An AI-powered dashboard for monitoring and improving student engagement and attention in real-time using multimodal analysis.",
+  "requestFramePermissions": ["camera"]
+}
